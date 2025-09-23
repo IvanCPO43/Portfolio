@@ -1,0 +1,14 @@
+services:
+  react:
+    build: builder
+    hostname: react
+    networks:
+      my_red:
+    volumes:
+      - ./app:/app
+    ports:
+      - 5173:5173
+
+
+networks:
+  my_red:
