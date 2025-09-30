@@ -1,0 +1,30 @@
+
+.cardProject {
+    border: 2px white solid;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    background-color: rgba(36, 36, 36, 1);
+}
+.cardProject>div, .cardProject>img { 
+    width: 50%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 20px 0px 0px 20px;
+}
+.cardProject>div{
+    padding: 10px;
+}
+@media (max-width:1000px) {
+    .cardProject {
+        flex-direction: column;
+    }
+    .cardProject>div, .cardProject>img {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 20px 20px 0px 00px;
+    }
+    .cardProject>div {
+        width: fit-content;
+    }
+}

@@ -5,7 +5,8 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  background-color: #303030;
+  background: radial-gradient(circle,rgba(48, 48, 48, 1) 27%, rgba(36, 36, 36, 1) 100%);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;

@@ -1,15 +1,16 @@
 
-import image from '../assets/diploma.svg'
 import './Project.css'
 
-function Project( {name, description, link} ) {
+function Project( {name, description, link, picture} ) {
 
   return (
-    <div>
-      <img src={image} alt="Diploma image" />
-      <h2><a href={link}>{name}</a></h2>
-      <p>{description}</p>
-      <span>{link}</span>
+    <div className="cardProject">
+      <img src={picture} alt="Imagen representativa del programa" />
+      <div>
+        <h2><a href={link} target='true'>{name}</a></h2>
+        <p>{description}</p>
+        <span>{link}</span>
+      </div>
     </div>
   )
 }
