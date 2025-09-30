@@ -17,7 +17,7 @@ function App() {
   const projects = [
     {
       name: "Pokemon Santiago de Compostela",
-      description: "Proyecto creado para el trabajo final del curso de DAM con mucho cariño",
+      description: "Pokémon Santiago de Compostela es un videojuego en 2D inspirado en la saga Pokémon, donde el jugador es un Estudiante de Programación Pokémon que debe superar retos académicos y económicos en Santiago. El proyecto busca cumplir un sueño personal de crear un Pokémon propio, incluyendo sistemas de combate, captura, movilidad de NPCs, animaciones, bases de datos y mecánicas de supervivencia estudiantil. La trama se centra en superar el primer trimestre universitario.",
       link: "https://github.com/IvanCPO43/Pokemon_Santiago_DAM",
       picture: "https://raw.githubusercontent.com/IvanCPO43/Pokemon_Santiago_DAM/main/doc/img/pokemon.jpg"
     },

@@ -9,7 +9,6 @@ function Project( {name, description, link, picture} ) {
       <div>
         <h2><a href={link} target='true'>{name}</a></h2>
         <p>{description}</p>
-        <span>{link}</span>
       </div>
     </div>
   )
