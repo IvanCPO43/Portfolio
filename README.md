@@ -44,6 +44,9 @@ git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
 # Acceder al directorio
 cd TU_REPOSITORIO
 
+# Entrar en el repositorio
+docker compose run --rm react bash
+
 # Instalar dependencias
 npm install
 
