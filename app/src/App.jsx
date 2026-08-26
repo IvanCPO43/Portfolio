@@ -6,55 +6,82 @@ function App() {
 
   return (
     <>
-    <header>
-      <nav class="p-6 px-15 flex text-2xl">
-        <h3 class="font-black text-3xl text-primary">DEV_PORTFOLIO</h3>
-        <ul class="flex gap-10">
+      <header>
+        <nav class="p-6 px-15 flex text-2xl">
+          <h3 class="font-black text-3xl text-primary">DEV_PORTFOLIO</h3>
+          {/* <ul class="flex gap-10">
           <li>GAL/</li>
           <li>ESP/</li>
           <li>ENG/</li>
-        </ul>
-      </nav>
-      <div class="bg-secondary text-neutral p-10 px-25 flex flex-md-col items-center">
-        <div class="flex-1 flex flex-col gap-5">
-          <label class="bg-tertiary p-2 text-xl w-max"><strong>ESTADO LABORAL:</strong> ACTIVO</label>
-          <div>
-            <h1 class="text-6xl">&gt; HELLO WORLD!!</h1>
-            <h1 class="text-6xl text-primary">SOY IVÁN CABALEIRO POCEIRO</h1>
-            <p class="text-lg">Bienvenidos a mi presentación al mundo laboral a partir de un portfolio personalizado</p>
+        </ul> */}
+        </nav>
+        <div class="bg-secondary text-neutral p-10 px-25 flex flex-md-col items-center gap-10">
+          <div class="flex-1 flex flex-col gap-5">
+            <label class="bg-tertiary p-2 text-xl w-max"><strong>ESTADO LABORAL:</strong> ACTIVO</label>
+            <div>
+              <h1 class="text-6xl">&gt; HELLO WORLD!!</h1>
+              <h1 class="text-6xl text-primary">SOY IVÁN CABALEIRO POCEIRO</h1>
+              <p class="text-lg">Bienvenido a mi portfolio profesional, un espacio creado para presentar mi trayectoria,
+                mis conocimientos y los proyectos en los que he trabajado. A través de este portfolio
+                podrás conocer mejor mi perfil, las tecnologías con las que trabajo y proyectos dentro del mundo del desarrollo de software.
+                Mi objetivo es seguir creciendo profesionalmente, adquirir nuevos conocimientos y
+                aportar mis habilidades en entornos donde pueda continuar aprendiendo y desarrollándome
+                como profesional.</p>
+            </div>
+            <label class="bg-neutral text-black p-2 text-xl w-max"><strong>PUESTO OCUPADO:</strong> Desarrollador Full-Stack </label>
           </div>
-          <label class="bg-neutral text-black p-2 text-xl w-max"><strong>PUESTO OCUPADO:</strong> Desarrollador Full-Stack </label>
-        </div>
-        {/* <img src="https://github.com/IvanCPO43.png" alt="Imagen del usuario"  class="rounded-full border-10 border-primary object-cover h-110 w-110"/> */}
-        <img src={profile} alt="Imagen del usuario"  class="rounded-full border-10 border-primary object-cover h-110 w-110 bg-neutral"/>
-      </div>
-    </header>
-    <main class="flex-1">
-      <div class="p-10 px-25">
-        <h2 class="text-5xl">HABILIDADES</h2>
-      </div>
-      <div class="bg-secondary text-neutral p-10 px-25">
-        <h2 class="text-5xl">CURRICULUM</h2>
-      </div>
-      <div class="p-10 px-25">
-        <h2 class="text-5xl">PORTFOLIO</h2>
-      </div>
-      <div id="comment" class="bg-primary text-neutral p-10 px-25">
-        <h2 class="text-5xl">FORMULARIO</h2>
-      </div>
-    </main>
-    <footer class="p-10 px-25 flex text-xl bg-secondary text-neutral flex justify-between items-center">
-      <h3 class="font-black text-3xl text-primary">DEV_PORTFOLIO</h3>
-      <div class="flex flex-col items-end">
-        <ul class="flex gap-10">
-          <li>GITHUB/</li>
-          <li>LINKEDIN/</li>
-          <li>INSTAGRAM/</li>
-        </ul>
-        <p>@2026 IVÁN CABALEIRO POCEIRO</p>
-      </div>
+          {/* <img src="https://github.com/IvanCPO43.png" alt="Imagen del usuario"  class="rounded-full border-10 border-primary object-cover h-110 w-110"/> */}
 
-    </footer>
+          <img class="avatar-frame rounded-full object-cover h-110 w-110 " src={profile} alt="Foto de perfil" />
+
+        </div>
+      </header>
+      <main class="flex-1">
+        <div class="p-10 px-25">
+          <h2 class="text-5xl">HABILIDADES</h2>
+          <div class="grid grid-cols-3 gap-10 " >
+            <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
+              <h4 class="border-b-5 border-primary font-console">INFORMÁTICAS</h4>
+              <div class="card-body">
+                <p>Lista de habilidades informáticas</p>
+              </div>
+            </div>
+            <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
+              <h4 class="border-b-5 border-primary font-console">PROGRAMACIÓN</h4>
+              <div class="card-body">
+                <p>Vista donde se especifica el lenguaje de programacion con su respectivo logo. Tambien se incluyen tecnologias que he usado con su respectivo logo</p>
+              </div>
+            </div>
+            <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
+                <h4 class="border-b-5 border-primary font-console">IDIOMAS</h4>
+              <div class="card-body">
+                <p>Vista donde se especifica el idioma, una barra que indique la habilidad que tienes en el idioma y cirtificado si existe al filan</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-secondary text-neutral p-10 px-25">
+          <h2 class="text-5xl">CURRICULUM</h2>
+        </div>
+        <div class="p-10 px-25">
+          <h2 class="text-5xl">PORTFOLIO</h2>
+        </div>
+        <div id="comment" class="bg-primary text-neutral p-10 px-25">
+          <h2 class="text-5xl">FORMULARIO</h2>
+        </div>
+      </main>
+      <footer class="p-10 px-25 text-xl bg-secondary text-neutral flex justify-between items-center">
+        <h3 class="font-black text-3xl text-primary">DEV_PORTFOLIO</h3>
+        <div class="flex flex-col items-end">
+          <ul class="flex gap-10">
+            <li>GITHUB/</li>
+            <li>LINKEDIN/</li>
+            <li>INSTAGRAM/</li>
+          </ul>
+          <p>@2026 IVÁN CABALEIRO POCEIRO</p>
+        </div>
+
+      </footer>
     </>
   )
 }

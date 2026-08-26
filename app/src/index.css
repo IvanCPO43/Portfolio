@@ -7,11 +7,12 @@
   --color-secondary: var(--color--secondary);
   --color-tertiary: var(--color--tertiary);
   --color-neutral: var(--color--neutral);
+  --font-console: "JetBrains Mono", monospace;
 }
 
 :root {
   --color--primary: #DC143C;
-  --color--secondary: #000000;
+  --color--secondary: #1B1B1B;
   --color--tertiary: #007D7D;
   --color--neutral: #ffffff;
 }
