@@ -8,8 +8,8 @@ Este proyecto es un **portfolio personal** desarrollado con **React** y **Vite**
 
 - ⚡ **Vite**: Entorno de desarrollo rápido y optimizado para aplicaciones web modernas.  
 - ⚛️ **React**: Librería para la construcción de interfaces de usuario dinámicas y modulares.  
-- 🎨 **CSS**: Estilización y diseño responsive.  
-- 🔗 **GitHub Pages / Netifly**: Publicación del portfolio online.  
+- 🎨 **Tailwind**: Estilización y diseño responsive.  
+- 🔗 **GitHub Pages**: Publicación del portfolio online.  
 
 ---
 
