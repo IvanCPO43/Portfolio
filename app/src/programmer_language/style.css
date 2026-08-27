@@ -1,0 +1,14 @@
+.program_languaje > div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.program_languaje i{
+    width: 30px;
+    height: 30px;
+}
+
+

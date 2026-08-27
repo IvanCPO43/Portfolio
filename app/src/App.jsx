@@ -1,8 +1,32 @@
 
 import './App.css'
 import profile from './assets/profile.png';
+import Hability from './hability_card/Hability';
+import Programmer from './programmer_language/Programmer.jsx';
 
 function App() {
+
+  const habilitiesList = [];
+  for (const hability of GetListHabilities()) {
+    habilitiesList.push(
+      <Hability 
+        title={hability.title} 
+        description={hability.description} 
+      />
+    );
+  }
+
+  const programmerList = [];
+  for (const programmer of GetListProgrammer()) {
+    programmerList.push(
+      <Programmer 
+        title={programmer.title} 
+        valoration={programmer.valoration} 
+        icon={programmer.icon} 
+      />
+    );
+  }
+
 
   return (
     <>
@@ -42,14 +66,16 @@ function App() {
           <div class="grid grid-cols-3 gap-10 " >
             <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
               <h4 class="border-b-5 border-primary font-console">INFORMÁTICAS</h4>
-              <div class="card-body">
                 <p>Lista de habilidades informáticas</p>
+              <div class="card-body flex flex-wrap justify-center">
+                {habilitiesList}
               </div>
             </div>
             <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
               <h4 class="border-b-5 border-primary font-console">PROGRAMACIÓN</h4>
               <div class="card-body">
                 <p>Vista donde se especifica el lenguaje de programacion con su respectivo logo. Tambien se incluyen tecnologias que he usado con su respectivo logo</p>
+                {programmerList}
               </div>
             </div>
             <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
@@ -84,6 +110,27 @@ function App() {
       </footer>
     </>
   )
+}
+
+function GetListHabilities(){
+
+  return [
+    {
+      title: "Prueba social",
+      description: "Pruebas que no ayudan a nadie"
+    }
+    ]
+}
+
+function GetListProgrammer(){
+
+  return [
+    {
+      title: "ASP.NET",
+      valoration: 7,
+      icon: null
+    }
+    ]
 }
 
 export default App
