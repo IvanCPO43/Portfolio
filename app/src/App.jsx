@@ -71,10 +71,9 @@ function App() {
                 {habilitiesList}
               </div>
             </div>
-            <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
+            <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white" id="programs">
               <h4 class="border-b-5 border-primary font-console">PROGRAMACIÓN</h4>
-              <div class="card-body">
-                <p>Vista donde se especifica el lenguaje de programacion con su respectivo logo. Tambien se incluyen tecnologias que he usado con su respectivo logo</p>
+              <div class="card-body grid grid-cols-2 gap-2">
                 {programmerList}
               </div>
             </div>
@@ -128,9 +127,29 @@ function GetListProgrammer(){
     {
       title: "ASP.NET",
       valoration: 7,
-      icon: null
+      icon: "devicon-dotnetcore-plain"
+    },
+    {
+      title: "HTML",
+      valoration: 9,
+      icon: "devicon-dotnetcore-plain"
+    },
+    {
+      title: "CSS",
+      valoration: 8,
+      icon: "devicon-dotnetcore-plain"
+    },
+    {
+      title: "PYTHON",
+      valoration: 5.6,
+      icon: "devicon-dotnetcore-plain"
+    },
+    {
+      title: "KOTLIN",
+      valoration: 6,
+      icon: "devicon-dotnetcore-plain"
     }
-    ]
+  ]
 }
 
 export default App

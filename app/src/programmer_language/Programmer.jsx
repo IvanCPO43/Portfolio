@@ -16,13 +16,13 @@ function Programmer({ title, valoration, icon }) {
 
   return (
     <>
-      <div class="program_languaje flex flex-col p-3">
+      <div class="program_languaje flex flex-col p-2 border-2">
         <div>
-          <i class="devicon-dotnetcore-plain"/>
+          <i class={icon}/>
           <h5 class="font-bold ">{title}</h5>
         </div>
         <div class="justify-between">
-          <div class="flex-1 grid grid-cols-5 gap-3">
+          <div class="flex-1 grid grid-cols-5 gap-2">
             {valoration_view}
           </div>
           <p class="font-bold ">{valoration}</p>
