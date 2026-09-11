@@ -1,8 +1,10 @@
 
 import './App.css'
 import profile from './assets/profile.png';
+import profile2 from './assets/profile.jpg';
 import Hability from './hability_card/Hability';
 import Programmer from './programmer_language/Programmer.jsx';
+import Language from './language_card/Language.jsx';
 
 function App() {
 
@@ -23,6 +25,17 @@ function App() {
         title={programmer.title} 
         valoration={programmer.valoration} 
         icon={programmer.icon} 
+      />
+    );
+  }
+
+  const languageList = [];
+  for (const language of GetListLanguage()) {
+    languageList.push(
+      <Language 
+        title={language.title} 
+        description={language.description} 
+        valoration={language.valoration} 
       />
     );
   }
@@ -54,33 +67,35 @@ function App() {
             </div>
             <label class="bg-neutral text-black p-2 text-xl w-max"><strong>PUESTO OCUPADO:</strong> Desarrollador Full-Stack </label>
           </div>
-          {/* <img src="https://github.com/IvanCPO43.png" alt="Imagen del usuario"  class="rounded-full border-10 border-primary object-cover h-110 w-110"/> */}
 
-          <img class="avatar-frame rounded-full object-cover h-110 w-110 " src={profile} alt="Foto de perfil" />
+          {/* <img class="avatar-frame rounded-full object-cover h-110 w-110 " src={profile} alt="Foto de perfil" /> */}
+          {/* <img class="avatar-frame rounded-full object-cover h-80 w-80 " src="https://github.com/IvanCPO43.png" alt="Foto de perfil relacionado con el usuario del github" /> */}
+          <img class="avatar-frame rounded-full object-cover h-80 w-80 " src={profile2} alt="Foto de perfil relacionado con el usuario del github" />
 
         </div>
       </header>
       <main class="flex-1">
         <div class="p-10 px-25">
           <h2 class="text-5xl">HABILIDADES</h2>
-          <div class="grid grid-cols-3 gap-10 " >
+          <div class="grid grid-cols-2 gap-10 " >
             <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
-              <h4 class="border-b-5 border-primary font-console">INFORMÁTICAS</h4>
-                <p>Lista de habilidades informáticas</p>
+              <h4 class="border-b-5 border-primary font-console mb-2">INFORMÁTICAS</h4>
+              <p>Lista de habilidades informáticas</p>
               <div class="card-body flex flex-wrap justify-center">
                 {habilitiesList}
               </div>
             </div>
             <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white" id="programs">
-              <h4 class="border-b-5 border-primary font-console">PROGRAMACIÓN</h4>
+              <h4 class="border-b-5 border-primary font-console mb-2">PROGRAMACIÓN</h4>
               <div class="card-body grid grid-cols-2 gap-2">
                 {programmerList}
               </div>
             </div>
-            <div class="p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
-                <h4 class="border-b-5 border-primary font-console">IDIOMAS</h4>
-              <div class="card-body">
+            <div class="col-span-2 p-4 border-3 drop-shadow-[5px_5px_0px_rgba(0,0,0,1)] bg-white">
+                <h4 class="border-b-5 border-primary font-console mb-2">IDIOMAS</h4>
+              <div class="card-body grid grid-cols-4 gap-2">
                 <p>Vista donde se especifica el idioma, una barra que indique la habilidad que tienes en el idioma y cirtificado si existe al filan</p>
+                {languageList}
               </div>
             </div>
           </div>
@@ -152,4 +167,24 @@ function GetListProgrammer(){
   ]
 }
 
+function GetListLanguage(){
+
+  return [
+    {
+      title: "CASTELLANO",
+      description: "NATIVO",
+      valoration: 10,
+    },
+    {
+      title: "GALLEGO",
+      description: "NATIVO",
+      valoration: 10,
+    },
+    {
+      title: "INGLÉS",
+      description: "B2",
+      valoration: 6.3 ,
+    }
+  ]
+}
 export default App
