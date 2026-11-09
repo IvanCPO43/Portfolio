@@ -5,6 +5,7 @@ import profile2 from './assets/profile.jpg';
 
 import Hability_panel from './hability_panel/Hability_panel';
 import Curriculum from './curriculum_panel/Curriculum';
+import Portafolio from './portafolio_panel/Portafolio';
 
 function App() {
 
@@ -51,7 +52,7 @@ function App() {
             <Curriculum/>
         </div>
         <div class="p-10 px-25">
-          <h2 class="text-5xl">PORTFOLIO</h2>
+            <Portafolio/>
         </div>
         <div id="comment" class="bg-primary text-neutral p-10 px-25">
           <h2 class="text-5xl">FORMULARIO</h2>
