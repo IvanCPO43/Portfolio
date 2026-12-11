@@ -6,9 +6,3 @@
     align-items: center;
     border-bottom: 3px solid #dbdbdb;
 }
-
-#progress_life {
-    display:  flex;
-    flex-direction: column;
-    gap: 20px;
-}
